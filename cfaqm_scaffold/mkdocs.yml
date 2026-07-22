@@ -1,0 +1,6 @@
+site_name: cfaqm
+nav:
+  - Accueil: index.md
+  - Architecture: architecture.md
+plugins: [search, mkdocstrings]
+theme: {name: material}
